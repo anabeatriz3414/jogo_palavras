@@ -1,0 +1,410 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #f5e6e8, #d4b5c0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Quicksand', sans-serif;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 40px;
+    width: 600px;
+    max-width: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.game-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #b56576;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.floral-decoration {
+    color: #b56576;
+    font-size: 24px;
+    opacity: 0.7;
+}
+
+.setup-container {
+    animation: fadeIn 0.5s ease;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 12px 20px;
+    border: 2px solid #e9ecef;
+    border-radius: 25px;
+    font-size: 16px;
+    width: 200px;
+    text-align: center;
+    transition: all 0.3s ease;
+    font-family: 'Quicksand', sans-serif;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b56576;
+    box-shadow: 0 0 0 3px rgba(181, 101, 118, 0.1);
+}
+
+button {
+    background: #b56576;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #9e4a5c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.info-text {
+    color: #6c757d;
+    line-height: 1.8;
+}
+
+.info-text p {
+    margin: 10px 0;
+}
+
+.game-container {
+    animation: fadeIn 0.5s ease;
+}
+
+.player-card {
+    background: linear-gradient(135deg, #f8e1e4, #f5e6e8);
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.player-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #b56576;
+    font-weight: 600;
+}
+
+.player-name {
+    color: #b56576;
+    margin-top: 5px;
+    font-size: 24px;
+}
+
+.word-slots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.word-slot {
+    width: 55px;
+    height: 65px;
+    border-bottom: 3px solid #b56576;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 0 3px;
+    font-family: monospace;
+}
+
+.hint-area {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.hint-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #b56576;
+    font-weight: 600;
+}
+
+.hint-text {
+    margin-top: 10px;
+    color: #6c757d;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.wrong-letters-area {
+    margin: 20px 0;
+}
+
+.wrong-letters-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.wrong-letters-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.wrong-letter {
+    background: #ffe5e5;
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.input-group {
+    margin: 25px 0;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #b56576;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.letter-input-wrapper {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+#letter-input {
+    width: 80px;
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.status-info {
+    margin: 20px 0;
+}
+
+.error-counter {
+    margin-bottom: 15px;
+}
+
+.error-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #dc3545;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.error-dots {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.error-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #e9ecef;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.error-dot.active {
+    background: #dc3545;
+    transform: scale(1.2);
+}
+
+.game-message {
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+.btn-reset {
+    background: #6c757d;
+    margin-top: 10px;
+}
+
+.btn-reset:hover {
+    background: #5a6268;
+}
+
+.credits {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e9ecef;
+    font-size: 12px;
+    color: #adb5bd;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .word-slot {
+        width: 40px;
+        height: 50px;
+        font-size: 28px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+}
+
+/* ========================= */
+/* TEMA VITÓRIA - AZUL CLARO */
+/* ========================= */
+
+body.vitoria {
+    background: linear-gradient(135deg, #dff6ff, #b8e8ff);
+}
+
+body.vitoria h1,
+body.vitoria .player-name,
+body.vitoria .player-label,
+body.vitoria .hint-label,
+body.vitoria .input-group label {
+    color: #4da6d9;
+}
+
+body.vitoria .container {
+    background: rgba(240, 250, 255, 0.95);
+    box-shadow: 0 10px 30px rgba(77, 166, 217, 0.2);
+}
+
+body.vitoria .player-card,
+body.vitoria .hint-area {
+    background: linear-gradient(135deg, #e6f7ff, #d6f0ff);
+}
+
+body.vitoria button {
+    background: #6ec6f5;
+}
+
+body.vitoria button:hover {
+    background: #52b5ea;
+}
+
+body.vitoria .word-slot {
+    border-bottom: 3px solid #6ec6f5;
+    color: #4da6d9;
+}
+
+body.vitoria input:focus {
+    border-color: #6ec6f5;
+    box-shadow: 0 0 0 3px rgba(110, 198, 245, 0.2);
+}
+
+/* ======================= */
+/* TEMA DERROTA - ROSA */
+/* ======================= */
+
+body.derrota {
+    background: linear-gradient(135deg, #ffe0ea, #ffc1d6);
+}
+
+body.derrota h1,
+body.derrota .player-name,
+body.derrota .player-label,
+body.derrota .hint-label,
+body.derrota .input-group label {
+    color: #e26d98;
+}
+
+body.derrota .container {
+    background: rgba(255, 245, 248, 0.95);
+    box-shadow: 0 10px 30px rgba(226, 109, 152, 0.2);
+}
+
+body.derrota .player-card,
+body.derrota .hint-area {
+    background: linear-gradient(135deg, #ffe8f0, #ffd6e5);
+}
+
+body.derrota button {
+    background: #f28bb1;
+}
+
+body.derrota button:hover {
+    background: #eb6d9c;
+}
+
+body.derrota .word-slot {
+    border-bottom: 3px solid #f28bb1;
+    color: #d95d8a;
+}
+
+body.derrota input:focus {
+    border-color: #f28bb1;
+    box-shadow: 0 0 0 3px rgba(242, 139, 177, 0.2);
+}

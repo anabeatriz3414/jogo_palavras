@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palavras Delicadas</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="game-header">
+            <div class="floral-decoration">✧</div>
+            <h1>Palavras Delicadas</h1>
+            <div class="floral-decoration">✧</div>
+        </div>
+
+        <!-- TELA INICIAL -->
+        <div id="setup-container" class="setup-container">
+
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="nickname-input" 
+                    placeholder="seu nickname" 
+                    autocomplete="off"
+                >
+
+                <button id="comecar-btn" class="btn-primary">
+                    começar
+                </button>
+            </div>
+
+            <div class="info-text">
+                <p>✦ adivinhe a palavra secreta ✦</p>
+                <p>você tem 4 tentativas</p>
+            </div>
+
+        </div>
+
+        <!-- ÁREA DO JOGO -->
+        <div id="game-container" class="game-container hidden">
+
+            <!-- JOGADORA -->
+            <div class="player-card">
+                <span class="player-label">jogadora</span>
+                <h2 id="player-display" class="player-name"></h2>
+            </div>
+
+            <!-- PALAVRA -->
+            <div id="word-display" class="word-slots"></div>
+
+            <!-- DICA -->
+            <div class="hint-area">
+                <span class="hint-label">✦ dica ✦</span>
+                <p id="hint-display" class="hint-text"></p>
+            </div>
+
+            <!-- LETRAS ERRADAS -->
+            <div class="wrong-letters-area">
+                <span class="wrong-letters-label">
+                    letras erradas
+                </span>
+
+                <div 
+                    id="wrong-letters-container" 
+                    class="wrong-letters-container">
+                </div>
+            </div>
+
+            <!-- INPUT -->
+            <div class="input-group">
+
+                <label for="letter-input">
+                    digite uma letra
+                </label>
+
+                <div class="letter-input-wrapper">
+
+                    <input 
+                        type="text" 
+                        id="letter-input" 
+                        maxlength="1" 
+                        placeholder="?" 
+                        autocomplete="off"
+                    >
+
+                    <button id="enviar-btn" class="btn-submit">
+                        enviar
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- STATUS -->
+            <div class="status-info">
+
+                <div class="error-counter">
+
+                    <span class="error-label">
+                        erros
+                    </span>
+
+                    <div class="error-dots">
+                        <span class="error-dot" id="error-0"></span>
+                        <span class="error-dot" id="error-1"></span>
+                        <span class="error-dot" id="error-2"></span>
+                        <span class="error-dot" id="error-3"></span>
+                    </div>
+
+                </div>
+
+                <div id="game-message" class="game-message"></div>
+
+            </div>
+
+            <!-- RESET -->
+            <button id="reset-btn" class="btn-reset hidden">
+                jogar novamente
+            </button>
+
+        </div>
+
+        <!-- CRÉDITOS -->
+        <div class="credits">
+            <span>desenvolvido por: Ana Beatriz</span>
+            <span class="heart">✧</span>
+        </div>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="index.js"></script>
+
+</body>
+</html>
